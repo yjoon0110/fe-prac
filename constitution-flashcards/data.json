@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "category": "Articles",
+        "number": "Article 1",
+        "question": "What does Article 1 of the Indian Constitution state?",
+        "answer": "Article 1 declares India as a Union of States. It states that India shall be a Union of States and the territory of India shall consist of the territories of the States, the Union territories, and any territory that may be acquired."
+    },
+    {
+        "id": 2,
+        "category": "Articles",
+        "number": "Article 2",
+        "question": "What is Article 2 about?",
+        "answer": "Article 2 empowers the Parliament to admit or establish new states into the Union of India on such terms and conditions as it thinks fit."
+    },
+    {
+        "id": 3,
+        "category": "Articles",
+        "number": "Article 3",
+        "question": "What does Article 3 deal with?",
+        "answer": "Article 3 deals with the formation of new states and alteration of areas, boundaries, or names of existing states. Parliament can form new states, increase or decrease the area of any state, or alter the boundaries or names of states."
+    },
+    {
+        "id": 4,
+        "category": "Fundamental Rights",
+        "number": "Article 14",
+        "question": "What is Article 14?",
+        "answer": "Article 14 guarantees equality before law and equal protection of laws to all persons within the territory of India. It prohibits discrimination on grounds of religion, race, caste, sex, or place of birth."
+    },
+    {
+        "id": 5,
+        "category": "Fundamental Rights",
+        "number": "Article 15",
+        "question": "What does Article 15 state?",
+        "answer": "Article 15 prohibits discrimination on grounds of religion, race, caste, sex, or place of birth. However, it allows the State to make special provisions for women, children, and socially and educationally backward classes."
+    },
+    {
+        "id": 6,
+        "category": "Fundamental Rights",
+        "number": "Article 19",
+        "question": "What are the six freedoms under Article 19?",
+        "answer": "Article 19 guarantees six fundamental freedoms: (1) Freedom of speech and expression, (2) Freedom to assemble peaceably, (3) Freedom to form associations or unions, (4) Freedom to move freely throughout India, (5) Freedom to reside and settle in any part of India, (6) Freedom to practice any profession, occupation, trade, or business."
+    },
+    {
+        "id": 7,
+        "category": "Directive Principles",
+        "number": "Article 39",
+        "question": "What does Article 39 contain?",
+        "answer": "Article 39 contains certain principles of policy to be followed by the State, including securing adequate means of livelihood, distribution of material resources for common good, prevention of concentration of wealth, equal pay for equal work, and protection of children and youth."
+    },
+    {
+        "id": 8,
+        "category": "Schedules",
+        "number": "Schedule 1",
+        "question": "What is Schedule 1 of the Indian Constitution?",
+        "answer": "Schedule 1 lists the States and Union Territories of India and their territories. It defines the names and territories of all states and union territories."
+    },
+    {
+        "id": 9,
+        "category": "Schedules",
+        "number": "Schedule 2",
+        "question": "What does Schedule 2 contain?",
+        "answer": "Schedule 2 contains provisions regarding the emoluments, allowances, and privileges of the President, Governors, Judges, Comptroller and Auditor General, and other constitutional functionaries."
+    },
+    {
+        "id": 10,
+        "category": "Parts",
+        "number": "Part I",
+        "question": "What does Part I of the Constitution deal with?",
+        "answer": "Part I of the Indian Constitution deals with the Union and its Territory. It includes Articles 1 to 4, which define India as a Union of States and deal with admission or establishment of new states."
+    }
+]

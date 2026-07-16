@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constitution Flashcards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Constitution Flashcards</h1>
+        <p class="subtitle">Learn the Indian Constitution with flashcards</p>
+    </header>
+    <div class="container">
+        <section class="controls">
+            <button id="randomBtn" class="btn">Random Card</button>
+            <button id="flipBtn" class="btn">Flip Card</button>
+            <button id="nextBtn" class="btn">Next</button>
+        </section>
+        
+        <section class="flashcard-container">
+            <div class="flashcard" id="flashcard">
+                <div class="card-front">
+                    <h2 class="card-title">Question</h2>
+                    <p class="card-content" id="question">Click "Random Card" to start</p>
+                </div>
+                <div class="card-back">
+                    <h2 class="card-title">Answer</h2>
+                    <p class="card-content" id="answer">Answer will appear here</p>
+                </div>
+            </div>
+        </section>
+    </div>
+        
+        <section class="progress-section">
+            <p>Cards studied: <span id="progressCount">0</span></p>
+        </section>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

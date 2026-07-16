@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    position: relative;
+    width: 250px;
+    height: 200px;
+    transform: rotate(30deg);
+}
+
+p {
+    width: 100px;
+    height: 50px;
+    background-color: rgb(124, 124, 184);
+    border-radius: 50px;
+    position: absolute;
+    transform-origin: center center;
+}
+
+/* Horizontal bar - left side */
+.i1 {
+    left: 0;
+    top: 75px;
+    transform: rotate(-30deg);
+}
+
+/* Horizontal bar - right side */
+.i2 {
+    right: 0;
+    top: 75px;
+    transform: rotate(-30deg);
+}
+
+/* Vertical bar - top */
+.i3 {
+    left: 75px;
+    top: 0;
+    transform: rotate(60deg);
+}
+
+/* Vertical bar - bottom */
+.i4 {
+    left: 75px;
+    bottom: 0;
+    transform: rotate(60deg);
+}

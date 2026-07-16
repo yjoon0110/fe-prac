@@ -1,0 +1,62 @@
+<div class="top">
+    <div class="t-circle"></div>
+    <div class="t-circle">
+      <div class="p1-circle"></div>
+      <div class="p2-circle"></div>
+    </div>
+  </div>
+  <div class="b-circle"></div>
+    <style>
+  * {
+    margin: 0;
+  }
+    body {
+      background: #FADE8B;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }  
+    .top {
+      display: flex;
+    }
+    .t-circle {
+      width: 100px;
+      height: 50px;
+      border-top-left-radius: 100px;
+      border-top-right-radius: 100px;
+      background: #D2495C;
+    }
+    .t-circle:last-child {
+      position: relative;
+    }
+    .b-circle {
+      width: 200px;
+      height: 110px;
+      border-bottom-left-radius: 100px;
+      border-bottom-right-radius: 100px;
+      background: #D2495C;
+    }
+    .p1-circle {
+        background: #F28997;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: 1;
+      }
+    .p2-circle {
+        background: #F28997;
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        position: absolute;
+        top: 0;
+        right: 20px;
+        z-index: 1;
+      }
+  </style>
+  
